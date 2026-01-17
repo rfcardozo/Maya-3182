@@ -142,28 +142,11 @@ function Index() {
           ))}
         </div>
 
-        {/* Trust Section - Compact */}
-        <div className="mt-5 pt-4 border-t border-[#f1f5f9]">
-          <div className="flex items-center justify-center gap-4 text-[10px] text-[#94a3b8] uppercase tracking-wide">
-            <span className="flex items-center gap-1">
-              <svg className="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
-                <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-              </svg>
-              Research-backed
-            </span>
-            <span className="flex items-center gap-1">
-              <svg className="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
-                <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-              </svg>
-              No sponsors
-            </span>
-            <span className="flex items-center gap-1">
-              <svg className="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
-                <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-              </svg>
-              What I use
-            </span>
-          </div>
+        {/* Disclaimer */}
+        <div className="mt-5 text-center">
+          <p className="text-[10px] text-[#94a3b8]">
+            This is not medical advice
+          </p>
         </div>
 
         {/* Save CTA */}
