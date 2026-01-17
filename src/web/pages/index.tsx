@@ -8,8 +8,8 @@ const categories = [
   },
   {
     name: "Anti-Aging & Firmness",
-    product: "GHK-Cu Copper Peptide",
-    benefit: "Boosts collagen, improves elasticity",
+    product: "MOTS-c / SS-31 / Epithalon Thymosin",
+    benefit: "Longevity & Mitochondrial Health",
     cta: "Check Product",
     icon: "🧬",
   },
