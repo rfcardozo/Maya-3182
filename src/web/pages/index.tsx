@@ -77,7 +77,7 @@ function Index() {
           <div className="relative flex-shrink-0">
             <div className="absolute inset-0 accent-gradient rounded-full blur-lg opacity-30 scale-90" />
             <img
-              src="./influencer-new.png"
+              src="./influencer.png"
               alt="Maya - Bio-Active Skincare"
               className="relative w-16 h-16 md:w-20 md:h-20 object-cover object-top rounded-full ring-2 ring-white shadow-lg"
             />
