@@ -1,8 +1,8 @@
 const categories = [
   {
-    name: "Acne & Skin Repair",
-    product: "BPC-157 + Zinc Complex",
-    benefit: "Accelerates healing, calms inflammation",
+    name: "Injury Repair",
+    product: "BPC-157 / TB-500 / KPV",
+    benefit: "Reduces Inflammation, Tissue Regeneration, Gut Health",
     cta: "Check Product",
     icon: "✨",
   },
