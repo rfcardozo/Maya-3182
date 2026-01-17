@@ -103,12 +103,6 @@ function Index() {
           <p className="text-[15px] text-[#475569] leading-relaxed">
             I filter the noise so you don't have to. Here's what actually works.
           </p>
-          <a
-            href="#injury-repair"
-            className="inline-flex items-center gap-2 mt-3 px-5 py-2.5 text-sm font-medium text-white accent-gradient rounded-full shadow-md shadow-teal-500/20 hover:opacity-90 transition-opacity"
-          >
-            Shop Injury Repair
-          </a>
         </div>
 
         {/* Product Categories - Main Focus */}
