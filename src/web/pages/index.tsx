@@ -108,9 +108,6 @@ function Index() {
             className="inline-flex items-center gap-2 mt-3 px-5 py-2.5 text-sm font-medium text-white accent-gradient rounded-full shadow-md shadow-teal-500/20 hover:opacity-90 transition-opacity"
           >
             Shop Injury Repair
-            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 14l-7 7m0 0l-7-7m7 7V3" />
-            </svg>
           </a>
         </div>
 
