@@ -103,12 +103,15 @@ function Index() {
           <p className="text-[15px] text-[#475569] leading-relaxed">
             I filter the noise so you don't have to. Here's what actually works.
           </p>
-          <div className="flex items-center justify-center gap-1 mt-2 text-teal-600">
-            <svg className="w-4 h-4 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <a
+            href="#injury-repair"
+            className="inline-flex items-center gap-2 mt-3 px-5 py-2.5 text-sm font-medium text-white accent-gradient rounded-full shadow-md shadow-teal-500/20 hover:opacity-90 transition-opacity"
+          >
+            Shop Injury Repair
+            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 14l-7 7m0 0l-7-7m7 7V3" />
             </svg>
-            <span className="text-xs font-medium">My picks</span>
-          </div>
+          </a>
         </div>
 
         {/* Product Categories - Main Focus */}
@@ -116,6 +119,7 @@ function Index() {
           {categories.map((category, index) => (
             <a
               key={index}
+              id={category.name === "Injury Repair" ? "injury-repair" : undefined}
               href="#"
               className="product-card block p-4 rounded-2xl bg-white border border-[#f1f5f9] hover:border-teal-200"
             >
