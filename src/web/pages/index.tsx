@@ -28,9 +28,9 @@ const categories = [
     icon: "🌱",
   },
   {
-    name: "Metabolism & Fat Loss",
-    product: "Retatrutide Protocol",
-    benefit: "Supports metabolic health naturally",
+    name: "Metabolism & Fat Loss Support",
+    product: "Retatrutide / Tirzepatide / Semaglutide",
+    benefit: "Metabolic & Weight Loss",
     cta: "Check Product",
     icon: "⚡",
   },
