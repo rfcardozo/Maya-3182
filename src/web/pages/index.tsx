@@ -14,9 +14,9 @@ const categories = [
     icon: "🧬",
   },
   {
-    name: "Glow & Skin Quality",
-    product: "Glutathione + NAC Stack",
-    benefit: "Brightens, detoxifies, evens tone",
+    name: "GH Boost",
+    product: "CJC-1295 / Ipamorelin / Sermorelin / Tesamorelin / IGF-1 LR3 / GHRP-6",
+    benefit: "Safe GH Pulse, Fat Loss, Sleep Quality, Mass Gain",
     cta: "Check Product",
     icon: "💫",
   },
