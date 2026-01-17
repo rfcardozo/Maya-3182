@@ -7,8 +7,8 @@ const categories = [
     icon: "✨",
   },
   {
-    name: "Anti-Aging & Firmness",
-    product: "MOTS-c / SS-31 / Epithalon Thymosin",
+    name: "Longevity",
+    product: "MOTS-c / SS-31 / Epithalon / Thymosin",
     benefit: "Longevity & Mitochondrial Health",
     cta: "Check Product",
     icon: "🧬",
